@@ -1,0 +1,1121 @@
+{
+ "products": [
+  {
+   "slug": "puhovyk-hutro-oversize",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Пуховик oversize з хутряним капюшоном"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Об'ємний пуховик oversize з розкішним хутряним капюшоном і в'язаними манжетами."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#cbb79b",
+     "photos": [
+      "DgZtpztojuT_0",
+      "DgZtpztojuT_f2",
+      "DgZtpztojuT_f4",
+      "DgZtpztojuT_f1"
+     ]
+    },
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливковий"
+     },
+     "hex": "#7a7a5e",
+     "photos": [
+      "DgXdmrmIDmv_0",
+      "DgXdmrmIDmv_f2",
+      "DgXdmrmIDmv_f4",
+      "DgXdmrmIDmv_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgZtpztojuT_0",
+    "DgZtpztojuT_f2",
+    "DgZtpztojuT_f4",
+    "DgZtpztojuT_f1",
+    "DgXdmrmIDmv_0",
+    "DgXdmrmIDmv_f2",
+    "DgXdmrmIDmv_f4",
+    "DgXdmrmIDmv_f1"
+   ],
+   "source": "DgZtpztojuT",
+   "date": "2026-12-01",
+   "isNew": true
+  },
+  {
+   "slug": "puhovyk-hutryanyi-komir",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Пуховик з довгим хутряним коміром"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Тепла куртка-пуховик із довгим пухнастим хутряним коміром по всій довжині застібки."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4b3329",
+     "photos": [
+      "DgZ3NHyIvAM_0",
+      "DgZ3NHyIvAM_f2",
+      "DgZ3NHyIvAM_f4",
+      "DgZ3NHyIvAM_f1"
+     ]
+    },
+    {
+     "id": "cocoa",
+     "name": {
+      "ru": "Какао"
+     },
+     "hex": "#5a4337",
+     "photos": [
+      "DgXdwxXIBYP_0",
+      "DgXdwxXIBYP_f2",
+      "DgXdwxXIBYP_f4",
+      "DgXdwxXIBYP_f1"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Графіт"
+     },
+     "hex": "#55565a",
+     "photos": [
+      "DgXcpgkI5Ps_0",
+      "DgXcpgkI5Ps_f2",
+      "DgXcpgkI5Ps_f4",
+      "DgXcpgkI5Ps_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgZ3NHyIvAM_0",
+    "DgZ3NHyIvAM_f2",
+    "DgZ3NHyIvAM_f4",
+    "DgZ3NHyIvAM_f1",
+    "DgXdwxXIBYP_0",
+    "DgXdwxXIBYP_f2",
+    "DgXdwxXIBYP_f4",
+    "DgXdwxXIBYP_f1",
+    "DgXcpgkI5Ps_0",
+    "DgXcpgkI5Ps_f2",
+    "DgXcpgkI5Ps_f4",
+    "DgXcpgkI5Ps_f1"
+   ],
+   "source": "DgZ3NHyIvAM",
+   "date": "2026-12-01",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-hutro-poyas",
+   "cat": "outer",
+   "fabric": "jacket",
+   "name": {
+    "ru": "Куртка з хутряною обробкою"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Укорочена куртка з об'ємним хутряним коміром і кулісою по низу — кілька кольорів у наявності."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сіра"
+     },
+     "hex": "#6f6c6a",
+     "photos": [
+      "DgMqtXrIAHK_0",
+      "DgMqtXrIAHK_f2",
+      "DgMqtXrIAHK_f4",
+      "DgMqtXrIAHK_f1"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Пудрова"
+     },
+     "hex": "#e7c8cc",
+     "photos": [
+      "DgKy2wso6lm_0",
+      "DgKy2wso6lm_f2",
+      "DgKy2wso6lm_f4",
+      "DgKy2wso6lm_f1"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорна"
+     },
+     "hex": "#1d1d1f",
+     "photos": [
+      "DgIq5NLIpLy_0",
+      "DgIq5NLIpLy_f2",
+      "DgIq5NLIpLy_f4",
+      "DgIq5NLIpLy_f1"
+     ]
+    },
+    {
+     "id": "cocoa",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a382e",
+     "photos": [
+      "DgIkPAuI8fx_0",
+      "DgIkPAuI8fx_f2",
+      "DgIkPAuI8fx_f4",
+      "DgIkPAuI8fx_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgMqtXrIAHK_0",
+    "DgMqtXrIAHK_f2",
+    "DgMqtXrIAHK_f4",
+    "DgMqtXrIAHK_f1",
+    "DgKy2wso6lm_0",
+    "DgKy2wso6lm_f2",
+    "DgKy2wso6lm_f4",
+    "DgKy2wso6lm_f1",
+    "DgIq5NLIpLy_0",
+    "DgIq5NLIpLy_f2",
+    "DgIq5NLIpLy_f4",
+    "DgIq5NLIpLy_f1",
+    "DgIkPAuI8fx_0",
+    "DgIkPAuI8fx_f2",
+    "DgIkPAuI8fx_f4",
+    "DgIkPAuI8fx_f1"
+   ],
+   "source": "DgMqtXrIAHK",
+   "date": "2026-11-24",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-pesets-poyas",
+   "cat": "outer",
+   "fabric": "jacket",
+   "name": {
+    "ru": "Куртка з хутряними вставками та поясом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Подовжена куртка з хутряними вставками і поясом на талії."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "ice",
+     "name": {
+      "ru": "Крижано-блакитна"
+     },
+     "hex": "#b6c3cc",
+     "photos": [
+      "DgIiU7wI_e-_0",
+      "DgIiU7wI_e-_f2",
+      "DgIiU7wI_e-_f4",
+      "DgIiU7wI_e-_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgIiU7wI_e-_0",
+    "DgIiU7wI_e-_f2",
+    "DgIiU7wI_e-_f4",
+    "DgIiU7wI_e-_f1"
+   ],
+   "source": "DgIiU7wI_e-",
+   "date": "2026-11-20",
+   "isNew": false
+  },
+  {
+   "slug": "puhovyk-hlyanets",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Глянцевий пуховик з капюшоном"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Короткий об'ємний пуховик з глянцевим блиском і капюшоном."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#151515",
+     "photos": [
+      "DgSNqCPI-0t_0",
+      "DgSNqCPI-0t_f2",
+      "DgSNqCPI-0t_f4",
+      "DgSNqCPI-0t_f1"
+     ]
+    },
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Темно-синій"
+     },
+     "hex": "#1e2638",
+     "photos": [
+      "DgQcGRPIXMT_0",
+      "DgQcGRPIXMT_f2",
+      "DgQcGRPIXMT_f4",
+      "DgQcGRPIXMT_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgSNqCPI-0t_0",
+    "DgSNqCPI-0t_f2",
+    "DgSNqCPI-0t_f4",
+    "DgSNqCPI-0t_f1",
+    "DgQcGRPIXMT_0",
+    "DgQcGRPIXMT_f2",
+    "DgQcGRPIXMT_f4",
+    "DgQcGRPIXMT_f1"
+   ],
+   "source": "DgSNqCPI-0t",
+   "date": "2026-11-28",
+   "isNew": true
+  },
+  {
+   "slug": "puhovyk-poyas-shokolad",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Пуховик з поясом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Стьобаний пуховик із поясом, що підкреслює талію, і високим коміром."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#3f2c25",
+     "photos": [
+      "DgSeHnaI1aY_0",
+      "DgSeHnaI1aY_f2",
+      "DgSeHnaI1aY_f4",
+      "DgSeHnaI1aY_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgSeHnaI1aY_0",
+    "DgSeHnaI1aY_f2",
+    "DgSeHnaI1aY_f4",
+    "DgSeHnaI1aY_f1"
+   ],
+   "source": "DgSeHnaI1aY",
+   "date": "2026-11-28",
+   "isNew": false
+  },
+  {
+   "slug": "puhovyk-kant",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Короткий пуховик з контрастним кантом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Короткий пуховик зі стійкою та контрастним кантом по швах."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Світло-сірий"
+     },
+     "hex": "#c9c8c3",
+     "photos": [
+      "DgKkxhdIjz9_0",
+      "DgKkxhdIjz9_f2",
+      "DgKkxhdIjz9_f4",
+      "DgKkxhdIjz9_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgKkxhdIjz9_0",
+    "DgKkxhdIjz9_f2",
+    "DgKkxhdIjz9_f4",
+    "DgKkxhdIjz9_f1"
+   ],
+   "source": "DgKkxhdIjz9",
+   "date": "2026-11-24",
+   "isNew": false
+  },
+  {
+   "slug": "puhovyk-bilyi",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Білий пуховик з капюшоном"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Укорочений білий пуховик з капюшоном — світлий акцент зимового образу."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#eeeeee",
+     "photos": [
+      "DgKVqdJIz7s_0",
+      "DgKVqdJIz7s_f2",
+      "DgKVqdJIz7s_f4",
+      "DgKVqdJIz7s_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgKVqdJIz7s_0",
+    "DgKVqdJIz7s_f2",
+    "DgKVqdJIz7s_f4",
+    "DgKVqdJIz7s_f1"
+   ],
+   "source": "DgKVqdJIz7s",
+   "date": "2026-11-24",
+   "isNew": false
+  },
+  {
+   "slug": "puhovyk-hutro-kapyushon",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Пуховик з хутряною опушкою"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Пуховик із хутряною опушкою капюшона та кишенями на блискавках."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "silver",
+     "name": {
+      "ru": "Срібно-сірий"
+     },
+     "hex": "#b4b3b1",
+     "photos": [
+      "DgKLpyiooz4_0",
+      "DgKLpyiooz4_f2",
+      "DgKLpyiooz4_f4",
+      "DgKLpyiooz4_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgKLpyiooz4_0",
+    "DgKLpyiooz4_f2",
+    "DgKLpyiooz4_f4",
+    "DgKLpyiooz4_f1"
+   ],
+   "source": "DgKLpyiooz4",
+   "date": "2026-11-24",
+   "isNew": false
+  },
+  {
+   "slug": "bomber-uteplenyi",
+   "cat": "outer",
+   "fabric": "jacket",
+   "name": {
+    "ru": "Утеплений бомбер"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Утеплена куртка-бомбер з високим коміром — для щоденних зимових образів."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Графіт"
+     },
+     "hex": "#4f5053",
+     "photos": [
+      "DgPux9QI4XL_0",
+      "DgPux9QI4XL_f2",
+      "DgPux9QI4XL_f4",
+      "DgPux9QI4XL_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgPux9QI4XL_0",
+    "DgPux9QI4XL_f2",
+    "DgPux9QI4XL_f4",
+    "DgPux9QI4XL_f1"
+   ],
+   "source": "DgPux9QI4XL",
+   "date": "2026-11-27",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-vyshyvka",
+   "cat": "outer",
+   "fabric": "jacket",
+   "name": {
+    "ru": "Куртка з вишитими квітами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Тепла куртка на блискавці з об'ємною вишивкою квітів."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричнева"
+     },
+     "hex": "#5a3a2c",
+     "photos": [
+      "DgSNg6RoQlA_0",
+      "DgSNg6RoQlA_f2",
+      "DgSNg6RoQlA_f4",
+      "DgSNg6RoQlA_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgSNg6RoQlA_0",
+    "DgSNg6RoQlA_f2",
+    "DgSNg6RoQlA_f4",
+    "DgSNg6RoQlA_f1"
+   ],
+   "source": "DgSNg6RoQlA",
+   "date": "2026-11-28",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-polo-romby",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Светр-поло з ромбами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Светр-поло з коміром на блискавці та класичним візерунком-ромбом."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4c3628",
+     "photos": [
+      "DgZ3aanolWo_0",
+      "DgZ3aanolWo_f2",
+      "DgZ3aanolWo_f4",
+      "DgZ3aanolWo_f1"
+     ]
+    },
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливковий"
+     },
+     "hex": "#5c5340",
+     "photos": [
+      "DgMqZ2RoQbB_0",
+      "DgMqZ2RoQbB_f2",
+      "DgMqZ2RoQbB_f4",
+      "DgMqZ2RoQbB_f1"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий"
+     },
+     "hex": "#8e8d8b",
+     "photos": [
+      "DgZy4ThIx1__0",
+      "DgZy4ThIx1__f2",
+      "DgZy4ThIx1__f4",
+      "DgZy4ThIx1__f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgZ3aanolWo_0",
+    "DgZ3aanolWo_f2",
+    "DgZ3aanolWo_f4",
+    "DgZ3aanolWo_f1",
+    "DgMqZ2RoQbB_0",
+    "DgMqZ2RoQbB_f2",
+    "DgMqZ2RoQbB_f4",
+    "DgMqZ2RoQbB_f1",
+    "DgZy4ThIx1__0",
+    "DgZy4ThIx1__f2",
+    "DgZy4ThIx1__f4",
+    "DgZy4ThIx1__f1"
+   ],
+   "source": "DgZ3aanolWo",
+   "date": "2026-12-01",
+   "isNew": true
+  },
+  {
+   "slug": "dzhemper-lampasy",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Джемпер-поло на блискавці з лампасами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "М'який джемпер з коміром на блискавці та контрастними смужками на рукавах."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a3a31",
+     "photos": [
+      "Dgcd6yYIoGX_0",
+      "Dgcd6yYIoGX_f2",
+      "Dgcd6yYIoGX_f4",
+      "Dgcd6yYIoGX_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "Dgcd6yYIoGX_0",
+    "Dgcd6yYIoGX_f2",
+    "Dgcd6yYIoGX_f4",
+    "Dgcd6yYIoGX_f1"
+   ],
+   "source": "Dgcd6yYIoGX",
+   "date": "2026-12-02",
+   "isNew": true
+  },
+  {
+   "slug": "dzhemper-chervonyi",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Червоний джемпер на блискавці"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Яскравий джемпер з коміром-стійкою на блискавці."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#d1121a",
+     "photos": [
+      "DgaHdMKoJRT_0",
+      "DgaHdMKoJRT_f2",
+      "DgaHdMKoJRT_f4",
+      "DgaHdMKoJRT_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgaHdMKoJRT_0",
+    "DgaHdMKoJRT_f2",
+    "DgaHdMKoJRT_f4",
+    "DgaHdMKoJRT_f1"
+   ],
+   "source": "DgaHdMKoJRT",
+   "date": "2026-12-02",
+   "isNew": true
+  },
+  {
+   "slug": "dzhemper-blakytnyi",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Джемпер на блискавці, блакитний"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Джемпер на блискавці насиченого блакитного кольору."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#4e83d1",
+     "photos": [
+      "DgKh8EWIGGt_0",
+      "DgKh8EWIGGt_f2",
+      "DgKh8EWIGGt_f4",
+      "DgKh8EWIGGt_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgKh8EWIGGt_0",
+    "DgKh8EWIGGt_f2",
+    "DgKh8EWIGGt_f4",
+    "DgKh8EWIGGt_f1"
+   ],
+   "source": "DgKh8EWIGGt",
+   "date": "2026-11-24",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-polo-rubchyk",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Светр-поло в рубчик"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Светр у рубчик з коміром-поло на блискавці."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4f3b2f",
+     "photos": [
+      "DgKMTwdIH7a_0",
+      "DgKMTwdIH7a_f2",
+      "DgKMTwdIH7a_f4",
+      "DgKMTwdIH7a_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgKMTwdIH7a_0",
+    "DgKMTwdIH7a_f2",
+    "DgKMTwdIH7a_f4",
+    "DgKMTwdIH7a_f1"
+   ],
+   "source": "DgKMTwdIH7a",
+   "date": "2026-11-24",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-kvity",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Светр з квітами"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Теплий светр з великим квітковим візерунком."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний з червоним"
+     },
+     "hex": "#1c1416",
+     "photos": [
+      "DgXdVPrIxaw_0",
+      "DgXdVPrIxaw_f2",
+      "DgXdVPrIxaw_f4",
+      "DgXdVPrIxaw_f1"
+     ]
+    },
+    {
+     "id": "wine",
+     "name": {
+      "ru": "Бордо з рожевим"
+     },
+     "hex": "#5a2632",
+     "photos": [
+      "DgNeZR9I0kX_0",
+      "DgNeZR9I0kX_f2",
+      "DgNeZR9I0kX_f4",
+      "DgNeZR9I0kX_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgXdVPrIxaw_0",
+    "DgXdVPrIxaw_f2",
+    "DgXdVPrIxaw_f4",
+    "DgXdVPrIxaw_f1",
+    "DgNeZR9I0kX_0",
+    "DgNeZR9I0kX_f2",
+    "DgNeZR9I0kX_f4",
+    "DgNeZR9I0kX_f1"
+   ],
+   "source": "DgXdVPrIxaw",
+   "date": "2026-11-30",
+   "isNew": true
+  },
+  {
+   "slug": "kardygan-chornyi",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Чорний кардиган на ґудзиках"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Класичний чорний кардиган на ґудзиках — база гардероба."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#161616",
+     "photos": [
+      "DgKnoPyIDbG_0",
+      "DgKnoPyIDbG_f2",
+      "DgKnoPyIDbG_f4",
+      "DgKnoPyIDbG_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgKnoPyIDbG_0",
+    "DgKnoPyIDbG_f2",
+    "DgKnoPyIDbG_f4",
+    "DgKnoPyIDbG_f1"
+   ],
+   "source": "DgKnoPyIDbG",
+   "date": "2026-11-24",
+   "isNew": false
+  },
+  {
+   "slug": "kardygan-pryntovanyi",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кардиган-бомбер з принтом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Кардиган на блискавці з графічним принтом і контрастними манжетами."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece5d6",
+     "photos": [
+      "DgXlOF8ogYM_0",
+      "DgXlOF8ogYM_f2",
+      "DgXlOF8ogYM_f4",
+      "DgXlOF8ogYM_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgXlOF8ogYM_0",
+    "DgXlOF8ogYM_f2",
+    "DgXlOF8ogYM_f4",
+    "DgXlOF8ogYM_f1"
+   ],
+   "source": "DgXlOF8ogYM",
+   "date": "2026-11-30",
+   "isNew": true
+  },
+  {
+   "slug": "kostyum-trykotazhnyi",
+   "cat": "knit",
+   "fabric": "set",
+   "name": {
+    "ru": "Трикотажний костюм: поло та штани"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Трикотажний костюм — поло на блискавці та широкі штани."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "steel",
+     "name": {
+      "ru": "Сіро-блакитний"
+     },
+     "hex": "#6d7a86",
+     "photos": [
+      "DgZt35joSNT_0",
+      "DgZt35joSNT_f2",
+      "DgZt35joSNT_f4",
+      "DgZt35joSNT_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgZt35joSNT_0",
+    "DgZt35joSNT_f2",
+    "DgZt35joSNT_f4",
+    "DgZt35joSNT_f1"
+   ],
+   "source": "DgZt35joSNT",
+   "date": "2026-12-01",
+   "isNew": true
+  },
+  {
+   "slug": "kardygan-limonnyi",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кардиган на блискавці, лимонний"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Ніжний лимонний кардиган на блискавці — в образі з зеленими вельветовими штанами."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "lemon",
+     "name": {
+      "ru": "Лимонний"
+     },
+     "hex": "#efeab0",
+     "photos": [
+      "DgXZQHMIl4k_0",
+      "DgXZQHMIl4k_f2",
+      "DgXZQHMIl4k_f4",
+      "DgXZQHMIl4k_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgXZQHMIl4k_0",
+    "DgXZQHMIl4k_f2",
+    "DgXZQHMIl4k_f4",
+    "DgXZQHMIl4k_f1"
+   ],
+   "source": "DgXZQHMIl4k",
+   "date": "2026-11-30",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "down": {
+   "ru": "Пуховик"
+  },
+  "jacket": {
+   "ru": "Куртка"
+  },
+  "knit": {
+   "ru": "Трикотаж"
+  },
+  "set": {
+   "ru": "Костюм"
+  }
+ },
+ "cats": [
+  {
+   "id": "outer",
+   "name": {
+    "ru": "Пуховики та куртки"
+   },
+   "lead": {
+    "ru": "Зима з хутром і без"
+   },
+   "cover": "DgZtpztojuT_0"
+  },
+  {
+   "id": "knit",
+   "name": {
+    "ru": "Светри та костюми"
+   },
+   "lead": {
+    "ru": "Трикотаж преміум-класу"
+   },
+   "cover": "DgZ3aanolWo_0"
+  }
+ ],
+ "ed": {
+  "DgZtpztojuT_0": [
+   720,
+   1280
+  ],
+  "DgMqtXrIAHK_0": [
+   720,
+   1280
+  ],
+  "DgSNqCPI-0t_0": [
+   720,
+   1280
+  ],
+  "DgZ3aanolWo_0": [
+   720,
+   1280
+  ],
+  "DgaHdMKoJRT_0": [
+   720,
+   1280
+  ],
+  "DgXdVPrIxaw_0": [
+   720,
+   1280
+  ],
+  "DgKy2wso6lm_0": [
+   720,
+   1280
+  ],
+  "DgZt35joSNT_0": [
+   720,
+   1280
+  ],
+  "DgXlOF8ogYM_0": [
+   720,
+   1280
+  ],
+  "DgIiU7wI_e-_0": [
+   720,
+   1280
+  ],
+  "DgKh8EWIGGt_0": [
+   720,
+   1280
+  ],
+  "DgXdmrmIDmv_0": [
+   720,
+   1280
+  ]
+ }
+}
