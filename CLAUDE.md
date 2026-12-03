@@ -4,7 +4,7 @@ Client: Instagram @italian_boutique2 («Italian boutique», 190K). Bio: «Маг
 Кращі фабрики Італії · Доставка по всьому світу · Передоплата 200 гривень · Повернення немає». No phone/address → Direct.
 Their reels have **no captions** → no prices/sizes on the site («Ціну уточнюйте»). Brief 2026-12-02: white onebyone.ua
 style, recent photos (fitting-room reels 13 Nov – 2 Dec). Site: **Ukrainian only**, ₴. Port **3072**, Chrome.
-Folder `~/Desktop/italian`. Not on GitHub/Vercel yet.
+Folder `~/Desktop/italian`. GitHub **plvn-code/italian-boutique** (public, `~/.local/bin/gh`). Vercel: vladgogal account, project **italian-boutique-ua** → https://italian-boutique-ua.vercel.app (framework nextjs, SSO off, env NEXT_PUBLIC_SITE_URL). Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes` (or `~/Desktop/_ig/ship.sh <folder> italian-boutique italian-boutique-ua`); if the domain doesn't move, `vercel --global-config ~/.vercel-crm alias set <deployment url> italian-boutique-ua.vercel.app`. CLI deploys only; noindex until launch. Commit + push + deploy after each finished task.
 
 
 **Talk to the user in Russian.** The client section at the top of this file says who the client is, the languages and
